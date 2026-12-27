@@ -1,0 +1,162 @@
+{
+  "start_date": "2026-12-27",
+  "last_run": "2026-12-27 18:14 IST",
+  "strategies": {
+    "Repo_MACD_Oscillator": {
+      "cash": 42716.20226647949,
+      "realized_pnl": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "peak_equity": 100000.0,
+      "max_dd_pct": 0.08579700109863188,
+      "errors": 0,
+      "positions": {
+        "ICICIAMC.NS": {
+          "qty": 6,
+          "entry_price": 2960.0,
+          "entry_fee": 26.64,
+          "entry_date": "2026-12-24"
+        },
+        "JUBLINGREA.NS": {
+          "qty": 30,
+          "entry_price": 662.4,
+          "entry_fee": 29.81,
+          "entry_date": "2026-12-24"
+        },
+        "ECLERX.NS": {
+          "qty": 12,
+          "entry_price": 1630.5,
+          "entry_fee": 29.35,
+          "entry_date": "2026-12-24"
+        }
+      }
+    },
+    "Repo_Awesome_Oscillator": {
+      "cash": 22057.259043945312,
+      "realized_pnl": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "peak_equity": 100000.0,
+      "max_dd_pct": 0.11673900292968027,
+      "errors": 0,
+      "positions": {
+        "AJANTPHARM.NS": {
+          "qty": 6,
+          "entry_price": 3312.8,
+          "entry_fee": 29.82,
+          "entry_date": "2026-12-24"
+        },
+        "GESHIP.NS": {
+          "qty": 12,
+          "entry_price": 1555.9,
+          "entry_fee": 28.01,
+          "entry_date": "2026-12-24"
+        },
+        "JUBLINGREA.NS": {
+          "qty": 30,
+          "entry_price": 662.4,
+          "entry_fee": 29.81,
+          "entry_date": "2026-12-24"
+        },
+        "KIMS.NS": {
+          "qty": 26,
+          "entry_price": 746.4,
+          "entry_fee": 29.11,
+          "entry_date": "2026-12-24"
+        }
+      }
+    },
+    "Repo_Parabolic_SAR": {
+      "cash": 7808.6208874359145,
+      "realized_pnl": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "peak_equity": 100000.0,
+      "max_dd_pct": 0.13807994874572616,
+      "errors": 0,
+      "positions": {
+        "ABB.NS": {
+          "qty": 2,
+          "entry_price": 7570.0,
+          "entry_fee": 22.71,
+          "entry_date": "2026-12-24"
+        },
+        "ACMESOLAR.NS": {
+          "qty": 49,
+          "entry_price": 404.9,
+          "entry_fee": 29.76,
+          "entry_date": "2026-12-24"
+        },
+        "ADANIPOWER.NS": {
+          "qty": 104,
+          "entry_price": 191.0,
+          "entry_fee": 29.8,
+          "entry_date": "2026-12-24"
+        },
+        "ATGL.NS": {
+          "qty": 40,
+          "entry_price": 490.85,
+          "entry_fee": 29.45,
+          "entry_date": "2026-12-24"
+        },
+        "CPPLUS.NS": {
+          "qty": 4,
+          "entry_price": 4393.8,
+          "entry_fee": 26.36,
+          "entry_date": "2026-12-24"
+        }
+      }
+    },
+    "Repo_RSI_Pattern": {
+      "cash": 3925.5654039764413,
+      "realized_pnl": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "peak_equity": 100000.0,
+      "max_dd_pct": 0.14389580818175454,
+      "errors": 0,
+      "positions": {
+        "AEGISVOPAK.NS": {
+          "qty": 62,
+          "entry_price": 318.9,
+          "entry_fee": 29.66,
+          "entry_date": "2026-12-24"
+        },
+        "BLS.NS": {
+          "qty": 72,
+          "entry_price": 276.47,
+          "entry_fee": 29.86,
+          "entry_date": "2026-12-24"
+        },
+        "BIOCON.NS": {
+          "qty": 47,
+          "entry_price": 418.9,
+          "entry_fee": 29.53,
+          "entry_date": "2026-12-24"
+        },
+        "BOSCHLTD.NS": {
+          "qty": 6,
+          "entry_price": 2900.0,
+          "entry_fee": 26.1,
+          "entry_date": "2026-12-24"
+        },
+        "CYIENT.NS": {
+          "qty": 13,
+          "entry_price": 1474.2,
+          "entry_fee": 28.75,
+          "entry_date": "2026-12-24"
+        }
+      }
+    },
+    "Repo_Heikin_Ashi": {
+      "cash": 100000.0,
+      "realized_pnl": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "peak_equity": 100000.0,
+      "max_dd_pct": 0.0,
+      "errors": 496,
+      "positions": {}
+    }
+  }
+}
