@@ -1,6 +1,6 @@
 {
   "start_date": "2026-12-27",
-  "last_run": "2026-12-30 23:40 IST",
+  "last_run": "2026-12-31 23:49 IST",
   "strategies": {
     "Repo_MACD_Oscillator": {
       "cash": 2801.600029144287,
@@ -48,7 +48,7 @@
       "realized_pnl": -524.5118149414084,
       "wins": 0,
       "losses": 1,
-      "peak_equity": 100000.0,
+      "peak_equity": 100397.8933360443,
       "max_dd_pct": 1.2696576283111645,
       "errors": 0,
       "positions": {
@@ -85,12 +85,12 @@
       }
     },
     "Repo_Parabolic_SAR": {
-      "cash": 2977.299598129277,
-      "realized_pnl": -828.3300338134741,
+      "cash": 10417.600098129276,
+      "realized_pnl": -1152.6550338134748,
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "peak_equity": 100000.0,
-      "max_dd_pct": 1.7977512441558794,
+      "max_dd_pct": 1.9402491145172098,
       "errors": 0,
       "positions": {
         "ACMESOLAR.NS": {
@@ -117,11 +117,11 @@
           "entry_fee": 29.14,
           "entry_date": "2026-12-29"
         },
-        "AUBANK.NS": {
-          "qty": 20,
-          "entry_price": 978.8,
-          "entry_fee": 29.36,
-          "entry_date": "2026-12-30"
+        "BAJAJHLDNG.NS": {
+          "qty": 1,
+          "entry_price": 11823.0,
+          "entry_fee": 17.73,
+          "entry_date": "2026-12-31"
         }
       }
     },
@@ -173,7 +173,7 @@
       "losses": 0,
       "peak_equity": 100000.0,
       "max_dd_pct": 0.0,
-      "errors": 1983,
+      "errors": 2478,
       "positions": {}
     }
   }
