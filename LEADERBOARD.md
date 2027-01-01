@@ -1,5 +1,5 @@
 # Exact GitHub Repo Paper Trading Arena (`je-suis-tm/quant-trading`)
-**Status:** `LIVE TESTING (Day 5 / 14)` | **Stocks Scanned:** `495` | **Last Run:** `2026-12-31 23:49 IST`
+**Status:** `LIVE TESTING (Day 7 / 14)` | **Stocks Scanned:** `495` | **Last Run:** `2027-01-02 00:08 IST`
 **Logic Mode:** `100% Unmodified Upstream Repo Signals (No Custom SL/Target)`
 
 | Rank | Exact Repo Strategy | Open | Closed | Win % | Realized (₹) | Unrealized (₹) | Equity (₹) | Return % | Max DD % |
